@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "Mizuki";
+"NSMicrophoneUsageDescription" = "用于你主动发送语音消息和发起通话。";
+"NSCameraUsageDescription" = "用于你拍照和进行视频通话。";
+"NSPhotoLibraryAddUsageDescription" = "将你选择保存的照片添加到相册。";
+"NSLocationWhenInUseUsageDescription" = "在你授权后分享大致位置。";
